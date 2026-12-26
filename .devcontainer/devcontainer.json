@@ -13,7 +13,7 @@
 
     // Use 'postCreateCommand' to run commands after the container is created.
     // Update PATH env variable
-    "postCreateCommand": "echo 'export MODULEPATH=/opt/lmod/modulefiles' >> ~/.bashrc && echo 'source /usr/share/lmod/lmod/init/bash' >> ~/.bashrc && echo 'module load cvw/2026.02.15' >> ~/.bashrc &&  bash -c 'source ~/.bashrc'",
+    "postCreateCommand": "echo 'export MODULEPATH=/opt/lmod/modulefiles' >> ~/.bashrc && echo 'source /usr/share/lmod/lmod/init/bash' >> ~/.bashrc && echo 'module load riscv/riscv-gnu-toolchain/2026.08.27 riscv/qemu/v11.1.1' >> ~/.bashrc &&  bash -c 'source ~/.bashrc'",
 
     // Configure tool-specific properties.
     "customizations": {
@@ -27,12 +27,12 @@
 		//"cmake.useCMakePresets": "auto",
 		"makefile.configureOnOpen": true,
 		// You can also pre-configure paths inside the container
-		"cortex-debug.armToolchainPath": "/opt/riscv/riscv-gnu-toolchain/2026.02.13/bin",
-		"cortex-debug.gdbPath": "/opt/riscv/riscv-gnu-toolchain/2026.02.13/bin/riscv64-unknown-elf-gdb",
+		"cortex-debug.armToolchainPath": "/opt/riscv/riscv-gnu-toolchain/2026.08.27/bin",
+		"cortex-debug.gdbPath": "/opt/riscv/riscv-gnu-toolchain/2026.08.27/bin/riscv64-unknown-elf-gdb",
 		"cortex-debug.openocdPath": "/opt/riscv/openocd/25.10.9/bin/openocd",
 		"cortex-debug.toolchainPrefix": "riscv64-unknown-elf",
-		"cortex-debug.objdumpPath": "/opt/riscv/riscv-gnu-toolchain/2026.02.13/bin/riscv64-unknown-elf-objdump",
-		"cortex-debug.nmPath": "/opt/riscv/riscv-gnu-toolchain/2026.02.13/bin/riscv64-unknown-elf-nm"
+		"cortex-debug.objdumpPath": "/opt/riscv/riscv-gnu-toolchain/2026.08.27/bin/riscv64-unknown-elf-objdump",
+		"cortex-debug.nmPath": "/opt/riscv/riscv-gnu-toolchain/2026.08.27/bin/riscv64-unknown-elf-nm"
 	    },
 	    "extensions": [
 		"webfreak.code-d",

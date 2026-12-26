@@ -10,7 +10,7 @@
                      "request": "launch",
                      // "servertype": "external",
                      "servertype": "qemu",
-                     "serverpath": "/opt/riscv/qemu/v10.2.0/bin/qemu-system-riscv64",
+                     "serverpath": "/opt/riscv/qemu/v11.1.1/bin/qemu-system-riscv64",
                      // "gdbTarget": "localhost:1234",
                      // "preLaunchTask": "Run QEMU Server",
                      "preLaunchTask": "Build RISC-V ASM", // Links to the task above
