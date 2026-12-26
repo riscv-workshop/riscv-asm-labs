@@ -14,7 +14,7 @@
                         },
             "command": "/opt/riscv/riscv-gnu-toolchain/2026.08.27/bin/riscv64-unknown-elf-gcc",
             "args": [
-                     "-g", "-O0", "-march=rv64i", "-mabi=lp64", "-mcmodel=medany",
+                     "-g", "-O0", "-march=rv64i_zicsr", "-mabi=lp64", "-mcmodel=medany",
                      "-nostdlib", "-Wl,--no-relax", //  "-Wl,-Ttext=0x1000",
                      "${file}", 
                      "-o", "${fileDirname}/${fileBasenameNoExtension}.elf",
